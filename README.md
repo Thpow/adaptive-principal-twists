@@ -33,6 +33,10 @@ Toy finite experiments show meaningful coverage amplification in compressed regi
 
 This repository is a conceptual research writeup. It does not contain an end-to-end factoring implementation, a cryptographic break, or attacks on real keys.
 
+## Collaboration
+
+Agent-facing instructions are in `AGENTS.md`. The central machine-readable task map, benchmark pipeline, and cross-repository index are at [prime-factorization-experiment](https://github.com/Thpow/prime-factorization-experiment). Contributions should be exact, reproducible, and explicit about what is not proved.
+
 ## Keywords
 
 number theory, integer factorization, number field sieve, algebraic number theory, lattice methods, quadratic forms
